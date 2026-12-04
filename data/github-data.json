@@ -5,44 +5,44 @@
     "bio": "CS undergrad & AI/ML enthusiast. Building prototypes, winning hackathons, and turning complex ideas into scalable code.",
     "location": "Uttarakhand",
     "public_repos_count": 10,
-    "followers": 2,
+    "followers": 3,
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/77809425?v=4",
     "profile_url": "https://github.com/FROSTY-MUG",
-    "harvested_at": "2026-12-03T13:58:58.761527+00:00",
-    "total_stars": 5,
+    "harvested_at": "2026-12-04T11:48:19.000412+00:00",
+    "total_stars": 6,
     "total_forks": 11
   },
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 2447813,
-      "percentage": 44.85
+      "bytes": 2459937,
+      "percentage": 44.97
     },
     {
       "language": "Python",
       "bytes": 1059478,
-      "percentage": 19.41
+      "percentage": 19.37
     },
     {
       "language": "JavaScript",
       "bytes": 647444,
-      "percentage": 11.86
+      "percentage": 11.84
     },
     {
       "language": "C++",
       "bytes": 432853,
-      "percentage": 7.93
+      "percentage": 7.91
     },
     {
       "language": "Rust",
       "bytes": 325633,
-      "percentage": 5.97
+      "percentage": 5.95
     },
     {
       "language": "HTML",
       "bytes": 139622,
-      "percentage": 2.56
+      "percentage": 2.55
     },
     {
       "language": "CSS",
@@ -72,7 +72,7 @@
       "html_url": "https://github.com/FROSTY-MUG/Ghost-Tag",
       "homepage": "https://frosty-mug.github.io/Ghost-Tag/",
       "is_fork": false,
-      "stars": 4,
+      "stars": 5,
       "forks": 2,
       "open_issues": 16,
       "primary_language": "TypeScript",
@@ -111,7 +111,7 @@
         "zero-knowledge"
       ],
       "created_at": "2026-11-13T06:45:18Z",
-      "updated_at": "2026-11-24T07:11:57Z",
+      "updated_at": "2026-12-03T17:34:45Z",
       "pushed_at": "2026-11-30T04:23:26Z",
       "default_branch": "main",
       "recent_commits": [
@@ -282,7 +282,7 @@
       "open_issues": 1,
       "primary_language": "TypeScript",
       "languages": {
-        "TypeScript": 645920,
+        "TypeScript": 658044,
         "CSS": 2048,
         "Java": 725,
         "PowerShell": 653,
@@ -296,25 +296,25 @@
       "topics": [],
       "created_at": "2026-04-08T19:36:49Z",
       "updated_at": "2026-12-03T07:11:03Z",
-      "pushed_at": "2026-12-03T11:43:33Z",
+      "pushed_at": "2026-12-04T01:41:28Z",
       "default_branch": "main",
       "recent_commits": [
         {
-          "sha": "881a75c",
-          "message": "feat: merge complete FPA UI, layout, styles, and Firestore schema into Synapsev1.1.1",
-          "date": "2026-12-03T10:05:56Z",
+          "sha": "5762b8a",
+          "message": "chore: add .antigravityignore for context hygiene",
+          "date": "2026-12-03T10:13:51Z",
           "author": "Aryan Arora"
         },
         {
-          "sha": "cd45707",
-          "message": "feat: merge FPA dashboard components, actions, and vectorize API into Synapsev1.1.1",
-          "date": "2026-12-03T10:00:43Z",
+          "sha": "168ec30",
+          "message": "fix(security): remove unauthenticated test endpoint app/actions/test.ts (ported from PR #18)",
+          "date": "2026-12-03T10:13:50Z",
           "author": "Aryan Arora"
         },
         {
-          "sha": "db64acd",
-          "message": "feat: add polyglot SDKs (C, C++, C#, TS, JS, Java, Rust, Python), DB backup script, and /api/health",
-          "date": "2026-12-03T09:58:49Z",
+          "sha": "4962074",
+          "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
+          "date": "2026-12-03T10:13:14Z",
           "author": "Aryan Arora"
         }
       ],
@@ -339,9 +339,15 @@
       "topics": [],
       "created_at": "2026-07-27T17:28:10Z",
       "updated_at": "2026-11-25T15:31:38Z",
-      "pushed_at": "2026-12-02T09:45:21Z",
+      "pushed_at": "2026-12-03T14:07:31Z",
       "default_branch": "main",
       "recent_commits": [
+        {
+          "sha": "3b2372e",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-03T13:58:58Z",
+          "author": "github-actions[bot]"
+        },
         {
           "sha": "90ac096",
           "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
@@ -353,12 +359,6 @@
           "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
           "date": "2026-12-01T00:29:56Z",
           "author": "github-actions[bot]"
-        },
-        {
-          "sha": "bd00076",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-11-30T04:45:50Z",
-          "author": "github-actions[bot]"
         }
       ],
       "is_pinned": false
@@ -369,7 +369,7 @@
       "html_url": "https://github.com/FROSTY-MUG/Ghost-Tag",
       "homepage": "https://frosty-mug.github.io/Ghost-Tag/",
       "is_fork": false,
-      "stars": 4,
+      "stars": 5,
       "forks": 2,
       "open_issues": 16,
       "primary_language": "TypeScript",
@@ -408,7 +408,7 @@
         "zero-knowledge"
       ],
       "created_at": "2026-11-13T06:45:18Z",
-      "updated_at": "2026-11-24T07:11:57Z",
+      "updated_at": "2026-12-03T17:34:45Z",
       "pushed_at": "2026-11-30T04:23:26Z",
       "default_branch": "main",
       "recent_commits": [
