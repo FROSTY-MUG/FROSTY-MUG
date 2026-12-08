@@ -9,7 +9,7 @@
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/77809425?v=4",
     "profile_url": "https://github.com/FROSTY-MUG",
-    "harvested_at": "2026-12-07T04:51:13.748364+00:00",
+    "harvested_at": "2026-12-08T00:53:33.222974+00:00",
     "total_stars": 6,
     "total_forks": 11
   },
@@ -272,6 +272,98 @@
   ],
   "all_repositories": [
     {
+      "name": "Synapsev1.1.1",
+      "description": "Voice Test",
+      "html_url": "https://github.com/FROSTY-MUG/Synapsev1.1.1",
+      "homepage": "https://synapse-zeta-three.vercel.app",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 14,
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 658044,
+        "CSS": 2048,
+        "Java": 725,
+        "PowerShell": 653,
+        "Rust": 527,
+        "JavaScript": 523,
+        "C": 519,
+        "C++": 504,
+        "C#": 440,
+        "Python": 364
+      },
+      "topics": [],
+      "created_at": "2026-04-08T19:36:49Z",
+      "updated_at": "2026-12-03T07:11:03Z",
+      "pushed_at": "2026-12-07T06:52:51Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "5762b8a",
+          "message": "chore: add .antigravityignore for context hygiene",
+          "date": "2026-12-03T10:13:51Z",
+          "author": "Aryan Arora"
+        },
+        {
+          "sha": "168ec30",
+          "message": "fix(security): remove unauthenticated test endpoint app/actions/test.ts (ported from PR #18)",
+          "date": "2026-12-03T10:13:50Z",
+          "author": "Aryan Arora"
+        },
+        {
+          "sha": "4962074",
+          "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
+          "date": "2026-12-03T10:13:14Z",
+          "author": "Aryan Arora"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
+      "name": "FROSTY-MUG",
+      "description": "",
+      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
+      "homepage": "",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "primary_language": "HTML",
+      "languages": {
+        "HTML": 29114,
+        "CSS": 14986,
+        "Python": 11433,
+        "JavaScript": 3903
+      },
+      "topics": [],
+      "created_at": "2026-07-27T17:28:10Z",
+      "updated_at": "2026-11-25T15:31:38Z",
+      "pushed_at": "2026-12-07T05:11:33Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "126f010",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-07T04:51:13Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "996d8e0",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-06T19:34:52Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "fcd631e",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-06T04:30:32Z",
+          "author": "github-actions[bot]"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
       "name": "Ghost-Tag",
       "description": "Zero-knowledge, offline-first encrypted vaults for NFC tags \u2014 AES-256-GCM, Argon2id, Reed-Solomon multi-tag recovery, and cross-platform Ghost Bridge.",
       "html_url": "https://github.com/FROSTY-MUG/Ghost-Tag",
@@ -340,98 +432,6 @@
         }
       ],
       "is_pinned": true
-    },
-    {
-      "name": "FROSTY-MUG",
-      "description": "",
-      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
-      "homepage": "",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "primary_language": "HTML",
-      "languages": {
-        "HTML": 29114,
-        "CSS": 14986,
-        "Python": 11433,
-        "JavaScript": 3903
-      },
-      "topics": [],
-      "created_at": "2026-07-27T17:28:10Z",
-      "updated_at": "2026-11-25T15:31:38Z",
-      "pushed_at": "2026-12-06T19:39:52Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "996d8e0",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-06T19:34:52Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "fcd631e",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-06T04:30:32Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "563112e",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-05T19:37:22Z",
-          "author": "github-actions[bot]"
-        }
-      ],
-      "is_pinned": false
-    },
-    {
-      "name": "Synapsev1.1.1",
-      "description": "Voice Test",
-      "html_url": "https://github.com/FROSTY-MUG/Synapsev1.1.1",
-      "homepage": "https://synapse-zeta-three.vercel.app",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 1,
-      "primary_language": "TypeScript",
-      "languages": {
-        "TypeScript": 658044,
-        "CSS": 2048,
-        "Java": 725,
-        "PowerShell": 653,
-        "Rust": 527,
-        "JavaScript": 523,
-        "C": 519,
-        "C++": 504,
-        "C#": 440,
-        "Python": 364
-      },
-      "topics": [],
-      "created_at": "2026-04-08T19:36:49Z",
-      "updated_at": "2026-12-03T07:11:03Z",
-      "pushed_at": "2026-12-04T01:41:28Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "5762b8a",
-          "message": "chore: add .antigravityignore for context hygiene",
-          "date": "2026-12-03T10:13:51Z",
-          "author": "Aryan Arora"
-        },
-        {
-          "sha": "168ec30",
-          "message": "fix(security): remove unauthenticated test endpoint app/actions/test.ts (ported from PR #18)",
-          "date": "2026-12-03T10:13:50Z",
-          "author": "Aryan Arora"
-        },
-        {
-          "sha": "4962074",
-          "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
-          "date": "2026-12-03T10:13:14Z",
-          "author": "Aryan Arora"
-        }
-      ],
-      "is_pinned": false
     },
     {
       "name": "Genome_Firewall",
