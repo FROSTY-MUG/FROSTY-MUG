@@ -9,7 +9,7 @@
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/77809425?v=4",
     "profile_url": "https://github.com/FROSTY-MUG",
-    "harvested_at": "2026-12-12T04:39:35.377502+00:00",
+    "harvested_at": "2026-12-13T03:25:04.281971+00:00",
     "total_stars": 6,
     "total_forks": 11
   },
@@ -272,49 +272,6 @@
   ],
   "all_repositories": [
     {
-      "name": "FROSTY-MUG",
-      "description": "",
-      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
-      "homepage": "",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "primary_language": "HTML",
-      "languages": {
-        "HTML": 29114,
-        "CSS": 14986,
-        "Python": 11433,
-        "JavaScript": 3903
-      },
-      "topics": [],
-      "created_at": "2026-07-27T17:28:10Z",
-      "updated_at": "2026-11-25T15:31:38Z",
-      "pushed_at": "2026-12-11T04:58:46Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "8c54927",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-11T04:53:37Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "19f5558",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-10T01:51:08Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "1796a75",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-09T08:11:49Z",
-          "author": "github-actions[bot]"
-        }
-      ],
-      "is_pinned": false
-    },
-    {
       "name": "Synapsev1.1.1",
       "description": "Voice Test",
       "html_url": "https://github.com/FROSTY-MUG/Synapsev1.1.1",
@@ -322,7 +279,7 @@
       "is_fork": false,
       "stars": 0,
       "forks": 0,
-      "open_issues": 14,
+      "open_issues": 15,
       "primary_language": "TypeScript",
       "languages": {
         "TypeScript": 658044,
@@ -339,7 +296,7 @@
       "topics": [],
       "created_at": "2026-04-08T19:36:49Z",
       "updated_at": "2026-12-03T07:11:03Z",
-      "pushed_at": "2026-12-07T06:52:51Z",
+      "pushed_at": "2026-12-12T19:44:01Z",
       "default_branch": "main",
       "recent_commits": [
         {
@@ -359,6 +316,103 @@
           "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
           "date": "2026-12-03T10:13:14Z",
           "author": "Aryan Arora"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
+      "name": "jocky-",
+      "description": "",
+      "html_url": "https://github.com/FROSTY-MUG/jocky-",
+      "homepage": "",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 10,
+      "primary_language": "Rust",
+      "languages": {
+        "Rust": 325106,
+        "C++": 48417,
+        "Go": 20758,
+        "Shell": 15777,
+        "PowerShell": 14057,
+        "Python": 13138,
+        "TypeScript": 5144,
+        "Makefile": 4665,
+        "C": 4355,
+        "Just": 3949,
+        "CMake": 3580,
+        "Swift": 2946,
+        "Batchfile": 987,
+        "HTML": 307,
+        "CSS": 182
+      },
+      "topics": [],
+      "created_at": "2026-09-26T20:11:51Z",
+      "updated_at": "2026-09-27T22:37:58Z",
+      "pushed_at": "2026-12-12T13:42:04Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "66d35b9",
+          "message": "docs(handoff): record commit SHA in STATE.md",
+          "date": "2026-09-27T22:37:43Z",
+          "author": "Aryan Arora"
+        },
+        {
+          "sha": "3834fa8",
+          "message": "docs(interfaces): freeze consent token, findings schema, manager API",
+          "date": "2026-09-27T22:36:46Z",
+          "author": "Aryan Arora"
+        },
+        {
+          "sha": "0e3e3c5",
+          "message": "STEP 3A: Windows C++ agent -- consent, in-process .jkm loader, collectors, BYOVD + injection detectors",
+          "date": "2026-09-27T22:35:27Z",
+          "author": "Aryan Arora"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
+      "name": "FROSTY-MUG",
+      "description": "",
+      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
+      "homepage": "",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "primary_language": "HTML",
+      "languages": {
+        "HTML": 29114,
+        "CSS": 14986,
+        "Python": 11433,
+        "JavaScript": 3903
+      },
+      "topics": [],
+      "created_at": "2026-07-27T17:28:10Z",
+      "updated_at": "2026-11-25T15:31:38Z",
+      "pushed_at": "2026-12-12T04:46:32Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "23e1558",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-12T04:39:35Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "8c54927",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-11T04:53:37Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "19f5558",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-10T01:51:08Z",
+          "author": "github-actions[bot]"
         }
       ],
       "is_pinned": false
@@ -478,60 +532,6 @@
         }
       ],
       "is_pinned": true
-    },
-    {
-      "name": "jocky-",
-      "description": "",
-      "html_url": "https://github.com/FROSTY-MUG/jocky-",
-      "homepage": "",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 1,
-      "open_issues": 10,
-      "primary_language": "Rust",
-      "languages": {
-        "Rust": 325106,
-        "C++": 48417,
-        "Go": 20758,
-        "Shell": 15777,
-        "PowerShell": 14057,
-        "Python": 13138,
-        "TypeScript": 5144,
-        "Makefile": 4665,
-        "C": 4355,
-        "Just": 3949,
-        "CMake": 3580,
-        "Swift": 2946,
-        "Batchfile": 987,
-        "HTML": 307,
-        "CSS": 182
-      },
-      "topics": [],
-      "created_at": "2026-09-26T20:11:51Z",
-      "updated_at": "2026-09-27T22:37:58Z",
-      "pushed_at": "2026-10-17T13:42:47Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "66d35b9",
-          "message": "docs(handoff): record commit SHA in STATE.md",
-          "date": "2026-09-27T22:37:43Z",
-          "author": "Aryan Arora"
-        },
-        {
-          "sha": "3834fa8",
-          "message": "docs(interfaces): freeze consent token, findings schema, manager API",
-          "date": "2026-09-27T22:36:46Z",
-          "author": "Aryan Arora"
-        },
-        {
-          "sha": "0e3e3c5",
-          "message": "STEP 3A: Windows C++ agent -- consent, in-process .jkm loader, collectors, BYOVD + injection detectors",
-          "date": "2026-09-27T22:35:27Z",
-          "author": "Aryan Arora"
-        }
-      ],
-      "is_pinned": false
     },
     {
       "name": "DSCPP-PBL",
