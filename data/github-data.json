@@ -9,40 +9,40 @@
     "following": 1,
     "avatar_url": "https://avatars.githubusercontent.com/u/77809425?v=4",
     "profile_url": "https://github.com/FROSTY-MUG",
-    "harvested_at": "2026-12-15T08:59:59.322156+00:00",
+    "harvested_at": "2026-12-16T05:18:33.747100+00:00",
     "total_stars": 6,
     "total_forks": 11
   },
   "languages": [
     {
       "language": "TypeScript",
-      "bytes": 2463799,
-      "percentage": 44.97
+      "bytes": 2465934,
+      "percentage": 44.92
     },
     {
       "language": "Python",
-      "bytes": 1059478,
-      "percentage": 19.34
+      "bytes": 1059487,
+      "percentage": 19.3
     },
     {
       "language": "JavaScript",
-      "bytes": 651788,
-      "percentage": 11.9
+      "bytes": 661129,
+      "percentage": 12.04
     },
     {
       "language": "C++",
       "bytes": 432853,
-      "percentage": 7.9
+      "percentage": 7.88
     },
     {
       "language": "Rust",
       "bytes": 325633,
-      "percentage": 5.94
+      "percentage": 5.93
     },
     {
       "language": "HTML",
       "bytes": 140198,
-      "percentage": 2.56
+      "percentage": 2.55
     },
     {
       "language": "CSS",
@@ -57,7 +57,7 @@
     {
       "language": "Swift",
       "bytes": 64500,
-      "percentage": 1.18
+      "percentage": 1.17
     },
     {
       "language": "PLpgSQL",
@@ -74,15 +74,15 @@
       "is_fork": false,
       "stars": 5,
       "forks": 2,
-      "open_issues": 18,
+      "open_issues": 19,
       "primary_language": "TypeScript",
       "languages": {
-        "TypeScript": 1036400,
-        "JavaScript": 225992,
+        "TypeScript": 1038535,
+        "JavaScript": 235333,
         "Swift": 61554,
         "HTML": 53871,
         "PLpgSQL": 45723,
-        "Python": 33024,
+        "Python": 33033,
         "C": 29945,
         "C++": 28684,
         "CSS": 17630,
@@ -112,9 +112,15 @@
       ],
       "created_at": "2026-11-13T06:45:18Z",
       "updated_at": "2026-12-09T02:49:03Z",
-      "pushed_at": "2026-12-14T04:20:25Z",
+      "pushed_at": "2026-12-15T16:27:01Z",
       "default_branch": "main",
       "recent_commits": [
+        {
+          "sha": "67ebb35",
+          "message": "docs: canonicalize documentation, ADR-0005, and v2.2.0 version sync (#64)",
+          "date": "2026-12-15T16:23:19Z",
+          "author": "Aryan Arora"
+        },
         {
           "sha": "7fa6519",
           "message": "fix(web): remove unused web/src/supabaseClient.ts referencing uninstalled package (#57)",
@@ -125,12 +131,6 @@
           "sha": "0d96866",
           "message": "feat(web): integrate Cloudflare Turnstile widget & fail-closed client guard (#56)",
           "date": "2026-12-05T08:27:06Z",
-          "author": "Aryan Arora"
-        },
-        {
-          "sha": "ba75ada",
-          "message": "fix(web): make Vite dist/ self-contained for Cloudflare Pages with security headers (#55)",
-          "date": "2026-12-05T08:24:32Z",
           "author": "Aryan Arora"
         }
       ],
@@ -279,15 +279,15 @@
       "is_fork": false,
       "stars": 5,
       "forks": 2,
-      "open_issues": 18,
+      "open_issues": 19,
       "primary_language": "TypeScript",
       "languages": {
-        "TypeScript": 1036400,
-        "JavaScript": 225992,
+        "TypeScript": 1038535,
+        "JavaScript": 235333,
         "Swift": 61554,
         "HTML": 53871,
         "PLpgSQL": 45723,
-        "Python": 33024,
+        "Python": 33033,
         "C": 29945,
         "C++": 28684,
         "CSS": 17630,
@@ -317,9 +317,15 @@
       ],
       "created_at": "2026-11-13T06:45:18Z",
       "updated_at": "2026-12-09T02:49:03Z",
-      "pushed_at": "2026-12-14T04:20:25Z",
+      "pushed_at": "2026-12-15T16:27:01Z",
       "default_branch": "main",
       "recent_commits": [
+        {
+          "sha": "67ebb35",
+          "message": "docs: canonicalize documentation, ADR-0005, and v2.2.0 version sync (#64)",
+          "date": "2026-12-15T16:23:19Z",
+          "author": "Aryan Arora"
+        },
         {
           "sha": "7fa6519",
           "message": "fix(web): remove unused web/src/supabaseClient.ts referencing uninstalled package (#57)",
@@ -331,58 +337,9 @@
           "message": "feat(web): integrate Cloudflare Turnstile widget & fail-closed client guard (#56)",
           "date": "2026-12-05T08:27:06Z",
           "author": "Aryan Arora"
-        },
-        {
-          "sha": "ba75ada",
-          "message": "fix(web): make Vite dist/ self-contained for Cloudflare Pages with security headers (#55)",
-          "date": "2026-12-05T08:24:32Z",
-          "author": "Aryan Arora"
         }
       ],
       "is_pinned": true
-    },
-    {
-      "name": "FROSTY-MUG",
-      "description": "",
-      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
-      "homepage": "",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "primary_language": "HTML",
-      "languages": {
-        "HTML": 29114,
-        "CSS": 14986,
-        "Python": 11433,
-        "JavaScript": 3903
-      },
-      "topics": [],
-      "created_at": "2026-07-27T17:28:10Z",
-      "updated_at": "2026-11-25T15:31:38Z",
-      "pushed_at": "2026-12-14T02:54:52Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "b0d88b9",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-14T02:45:35Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "5b109cd",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-13T03:25:04Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "23e1558",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-12T04:39:35Z",
-          "author": "github-actions[bot]"
-        }
-      ],
-      "is_pinned": false
     },
     {
       "name": "Synapsev1.1.1",
@@ -409,7 +366,7 @@
       "topics": [],
       "created_at": "2026-04-08T19:36:49Z",
       "updated_at": "2026-12-03T07:11:03Z",
-      "pushed_at": "2026-12-12T19:44:01Z",
+      "pushed_at": "2026-12-15T12:50:27Z",
       "default_branch": "main",
       "recent_commits": [
         {
@@ -429,6 +386,49 @@
           "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
           "date": "2026-12-03T10:13:14Z",
           "author": "Aryan Arora"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
+      "name": "FROSTY-MUG",
+      "description": "",
+      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
+      "homepage": "",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "primary_language": "HTML",
+      "languages": {
+        "HTML": 29114,
+        "CSS": 14986,
+        "Python": 11433,
+        "JavaScript": 3903
+      },
+      "topics": [],
+      "created_at": "2026-07-27T17:28:10Z",
+      "updated_at": "2026-11-25T15:31:38Z",
+      "pushed_at": "2026-12-15T09:07:55Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "1121a62",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-15T08:59:59Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "b0d88b9",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-14T02:45:35Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "5b109cd",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-13T03:25:04Z",
+          "author": "github-actions[bot]"
         }
       ],
       "is_pinned": false
