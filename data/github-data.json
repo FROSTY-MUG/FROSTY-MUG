@@ -9,7 +9,7 @@
     "following": 2,
     "avatar_url": "https://avatars.githubusercontent.com/u/77809425?v=4",
     "profile_url": "https://github.com/FROSTY-MUG",
-    "harvested_at": "2026-12-29T19:17:31.247051+00:00",
+    "harvested_at": "2026-12-30T03:54:38.521336+00:00",
     "total_stars": 6,
     "total_forks": 11
   },
@@ -272,49 +272,6 @@
   ],
   "all_repositories": [
     {
-      "name": "FROSTY-MUG",
-      "description": "",
-      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
-      "homepage": "",
-      "is_fork": false,
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "primary_language": "HTML",
-      "languages": {
-        "HTML": 29114,
-        "CSS": 14986,
-        "Python": 11433,
-        "JavaScript": 3903
-      },
-      "topics": [],
-      "created_at": "2026-07-27T17:28:10Z",
-      "updated_at": "2026-11-25T15:31:38Z",
-      "pushed_at": "2026-12-29T05:16:48Z",
-      "default_branch": "main",
-      "recent_commits": [
-        {
-          "sha": "1989017",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-29T05:04:33Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "98853db",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-28T21:44:57Z",
-          "author": "github-actions[bot]"
-        },
-        {
-          "sha": "2abf5d7",
-          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
-          "date": "2026-12-28T03:36:54Z",
-          "author": "github-actions[bot]"
-        }
-      ],
-      "is_pinned": false
-    },
-    {
       "name": "Synapsev1.1.1",
       "description": "Voice Test",
       "html_url": "https://github.com/FROSTY-MUG/Synapsev1.1.1",
@@ -322,7 +279,7 @@
       "is_fork": false,
       "stars": 0,
       "forks": 0,
-      "open_issues": 17,
+      "open_issues": 18,
       "primary_language": "TypeScript",
       "languages": {
         "TypeScript": 658044,
@@ -339,7 +296,7 @@
       "topics": [],
       "created_at": "2026-04-08T19:36:49Z",
       "updated_at": "2026-12-03T07:11:03Z",
-      "pushed_at": "2026-12-23T07:07:04Z",
+      "pushed_at": "2026-12-29T20:25:15Z",
       "default_branch": "main",
       "recent_commits": [
         {
@@ -359,6 +316,49 @@
           "message": "fix(security): add Zod validation and HTML escaping to server actions (ported from PR #18)",
           "date": "2026-12-03T10:13:14Z",
           "author": "Aryan Arora"
+        }
+      ],
+      "is_pinned": false
+    },
+    {
+      "name": "FROSTY-MUG",
+      "description": "",
+      "html_url": "https://github.com/FROSTY-MUG/FROSTY-MUG",
+      "homepage": "",
+      "is_fork": false,
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "primary_language": "HTML",
+      "languages": {
+        "HTML": 29114,
+        "CSS": 14986,
+        "Python": 11433,
+        "JavaScript": 3903
+      },
+      "topics": [],
+      "created_at": "2026-07-27T17:28:10Z",
+      "updated_at": "2026-11-25T15:31:38Z",
+      "pushed_at": "2026-12-29T19:23:04Z",
+      "default_branch": "main",
+      "recent_commits": [
+        {
+          "sha": "ebf2cf5",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-29T19:17:31Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "1989017",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-29T05:04:33Z",
+          "author": "github-actions[bot]"
+        },
+        {
+          "sha": "98853db",
+          "message": "chore: refresh portfolio telemetry from GitHub [skip ci]",
+          "date": "2026-12-28T21:44:57Z",
+          "author": "github-actions[bot]"
         }
       ],
       "is_pinned": false
